@@ -1,0 +1,7 @@
+.chromadb
+.venv
+.embeddings_cache.pkl
+.env
+*.pyc
+ASSESSMENT.pdf
+memorae_mock_events.json

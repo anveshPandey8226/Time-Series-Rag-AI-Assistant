@@ -1,0 +1,1146 @@
+[
+  {
+    "query": "What should I focus on today?",
+    "intent": "URGENCY",
+    "answer": "Today, Monday, April 13, 2026, you have several high-priority items to address before or between your scheduled meetings at 09:30 IST (engineering leadership standup), 11:00 IST (ingest migration review), 12:30 IST (UIE appendix working block), and 14:30 IST (UIE proposal review with Nina).\n\nHere are the top 5 actions, ordered by urgency:\n\n1.  **Overdue: Send the senior/junior scoring split for the finance hiring rubric.** This was due yesterday, April 12, and Rhea needs it by noon today (12:00 IST) to schedule interviews. Aarav noted that the senior AI engineer loop needs system design + evals, and the junior needs debugging + data sense.\n2.  **Send Mom's cardiology report summary.** This is due tonight, April 13, before her appointment tomorrow morning, April 14, at 09:00 IST.\n3.  **Finalize and send empty-state copy choices to Maya.** These are needed by Tuesday morning (April 14) for product, otherwise Maya will pick the safest default.\n4.  **Prepare the empty-state storyboard for the UIE design critique.** This is required for the critique scheduled for Tuesday, April 14, at 11:30 IST. Maya specifically requested the storyboard, not just screenshots.\n5.  **Prepare candidate packets for the Weekly hiring sync.** These are due before the meeting tomorrow, April 14, at 10:00 IST.",
+    "selected_context": [
+      {
+        "event_id": 164,
+        "timestamp": "2026-04-13T03:05:00+00:00",
+        "source": "slack",
+        "content": "#finance Rhea: Hiring rubric was due Apr 12. Please send the senior/junior scoring split by noon so interviews can be scheduled.",
+        "signal_score": 0.78,
+        "signal_type": "COMMITMENT",
+        "rrf_score": 0.3834,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 137,
+        "timestamp": "2026-04-11T00:04:00+00:00",
+        "source": "calendar",
+        "content": "Focus block scheduled for Apr 14 12:30 IST.",
+        "signal_score": 0.4688,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.3771,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 106,
+        "timestamp": "2026-04-09T05:30:00+00:00",
+        "source": "calendar",
+        "content": "Weekly hiring sync Apr 14 10:00 IST; candidate packets due before the meeting.",
+        "signal_score": 0.4433,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.2563,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 78,
+        "timestamp": "2026-04-07T05:10:00+00:00",
+        "source": "calendar",
+        "content": "Apartment maintenance visit Apr 12 11:00 IST. Someone needs to be home.",
+        "signal_score": 0.4167,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.244,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 75,
+        "timestamp": "2026-04-06T20:00:00+00:00",
+        "source": "calendar",
+        "content": "Focus block scheduled for Apr 14 15:00 IST.",
+        "signal_score": 0.3679,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.2336,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 82,
+        "timestamp": "2026-04-07T07:54:00+00:00",
+        "source": "calendar",
+        "content": "Working session scheduled for Apr 13 12:30 IST.",
+        "signal_score": 0.3801,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.2241,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 172,
+        "timestamp": "2026-04-13T09:40:00+00:00",
+        "source": "whatsapp",
+        "content": "Karan: I cannot pick Pari on Apr 15 after all. Flight moved. You need to leave by 17:20 for the parent-teacher call.",
+        "signal_score": 0.518,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.2132,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 182,
+        "timestamp": "2026-04-14T06:00:00+00:00",
+        "source": "calendar",
+        "content": "UIE design critique Apr 14 11:30 IST. Bring empty-state storyboard.",
+        "signal_score": 0.3482,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.2028,
+        "used_in_answer": true
+      },
+      {
+        "event_id": 68,
+        "timestamp": "2026-04-06T05:40:00+00:00",
+        "source": "calendar",
+        "content": "Mom cardiology appointment Apr 14 09:00 IST; send report summary tonight.",
+        "signal_score": 0.259,
+        "signal_type": "TASK",
+        "rrf_score": 0.1903,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 83,
+        "timestamp": "2026-04-07T08:25:00+00:00",
+        "source": "gmail",
+        "content": "Rhea: I need the senior/junior scoring split by Apr 12 so recruiting can schedule interviews next week.",
+        "signal_score": 0.3566,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.1483,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 195,
+        "timestamp": "2026-04-15T05:30:00+00:00",
+        "source": "calendar",
+        "content": "Q2 launch review Apr 15 11:00 IST. Owner table required.",
+        "signal_score": 0.185,
+        "signal_type": "TASK",
+        "rrf_score": 0.1356,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 174,
+        "timestamp": "2026-04-13T10:31:00+00:00",
+        "source": "slack",
+        "content": "#team Dev: Can we move the handoff by 30 minutes? Calendar is messy today.",
+        "signal_score": 0.234,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.1014,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 128,
+        "timestamp": "2026-04-10T09:40:00+00:00",
+        "source": "slack",
+        "content": "#infra Dev: Ingest migration review moved to Monday 11:00 IST because Arun is out Tuesday.",
+        "signal_score": 0.143,
+        "signal_type": "TASK",
+        "rrf_score": 0.0995,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 145,
+        "timestamp": "2026-04-11T11:45:00+00:00",
+        "source": "slack",
+        "content": "#product Maya: Need the empty-state copy choices by Tuesday morning or I will pick the safest default.",
+        "signal_score": 0.1438,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.0844,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 95,
+        "timestamp": "2026-04-08T05:35:00+00:00",
+        "source": "slack",
+        "content": "#uieng Maya: Design critique is Tue Apr 14 11:30 IST. Please bring the empty-state storyboard, not just screenshots.",
+        "signal_score": 0.1772,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.0773,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 159,
+        "timestamp": "2026-04-12T11:46:00+00:00",
+        "source": "slack",
+        "content": "#team Priya: Can we move standup by 30 minutes? Calendar is messy today.",
+        "signal_score": 0.0472,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.0348,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 167,
+        "timestamp": "2026-04-13T06:10:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: Need to finish finance hiring rubric tonight; senior AI engineer loop needs system design + evals, junior needs debugging + data sense.",
+        "signal_score": 0.042,
+        "signal_type": "TASK",
+        "rrf_score": 0.0299,
+        "used_in_answer": false
+      }
+    ],
+    "reasoning": {
+      "why_selected": "The highest priority items were selected based on their urgency and impact. The finance hiring rubric is overdue with an explicit deadline of noon today. Mom's cardiology report summary is due tonight. The empty-state copy choices and storyboard, and candidate packets are all due tomorrow morning, making them critical to complete today to avoid missing deadlines or stakeholder expectations. The UIE-related tasks (empty-state copy and storyboard) are linked to the canonical UIE proposal deadline of April 14, 11:30 IST (event #182).",
+      "why_ignored": "The apartment maintenance visit on April 12 was ignored as it is a past event and no explicit follow-up action for today was mentioned. Future focus blocks (April 14) and the Q2 launch review (April 15) were ignored as their deadlines are not today. Requests to move today's standup and handoff meetings were noted but did not result in an actionable item for the user to complete, as the calendar still shows the original times. Today's scheduled meetings themselves were not listed as actions, but the tasks are meant to be completed before or between them.",
+      "contradictions_resolved": [
+        {
+          "topic": "uie_proposal:deadline",
+          "stale": "Apr 13 14:30 IST",
+          "canonical": "Apr 14 11:30 IST"
+        },
+        {
+          "topic": "personal_tasks:deadline",
+          "stale": "Apr 15 17:30 IST",
+          "canonical": "Apr 12 11:00 IST"
+        }
+      ],
+      "uncertainty": "The exact preparation needed for the 11:00 IST ingest migration review is not specified. It is also unclear if the user needs to take action on the requests to move today's standup and handoff meetings, or if these have already been handled, as the calendar still reflects the original times."
+    },
+    "step1_stats": {
+      "total_events": 200,
+      "after_noise_filter": 127,
+      "bm25_candidates": 5,
+      "semantic_candidates": 50,
+      "union_candidates": 51,
+      "selected_for_context": 25,
+      "query_intent": "URGENCY",
+      "query_keywords": [
+        "focus",
+        "today",
+        "what",
+        "should",
+        "today?"
+      ]
+    },
+    "contradictions": [
+      {
+        "topic": "uie_proposal:deadline",
+        "stale_event_id": 16,
+        "stale_value": "Apr 11 18:00 IST",
+        "canonical_event_id": 182,
+        "canonical_value": "Apr 14 11:30 IST"
+      },
+      {
+        "topic": "uie_proposal:deadline",
+        "stale_event_id": 27,
+        "stale_value": "Apr 13 09:30 IST",
+        "canonical_event_id": 182,
+        "canonical_value": "Apr 14 11:30 IST"
+      },
+      {
+        "topic": "uie_proposal:deadline",
+        "stale_event_id": 110,
+        "stale_value": "Apr 10 16:00 to Apr 13 14:30 IST",
+        "canonical_event_id": 182,
+        "canonical_value": "Apr 14 11:30 IST"
+      },
+      {
+        "topic": "uie_proposal:deadline",
+        "stale_event_id": 165,
+        "stale_value": "Apr 13 09:30 IST",
+        "canonical_event_id": 182,
+        "canonical_value": "Apr 14 11:30 IST"
+      },
+      {
+        "topic": "uie_proposal:deadline",
+        "stale_event_id": 166,
+        "stale_value": "Apr 13 11:00 IST",
+        "canonical_event_id": 182,
+        "canonical_value": "Apr 14 11:30 IST"
+      },
+      {
+        "topic": "uie_proposal:deadline",
+        "stale_event_id": 168,
+        "stale_value": "Apr 13 12:30 IST",
+        "canonical_event_id": 182,
+        "canonical_value": "Apr 14 11:30 IST"
+      },
+      {
+        "topic": "uie_proposal:deadline",
+        "stale_event_id": 170,
+        "stale_value": "Apr 13 14:30 IST",
+        "canonical_event_id": 182,
+        "canonical_value": "Apr 14 11:30 IST"
+      },
+      {
+        "topic": "personal_tasks:deadline",
+        "stale_event_id": 43,
+        "stale_value": "Apr 15 17:30 IST",
+        "canonical_event_id": 78,
+        "canonical_value": "Apr 12 11:00 IST"
+      }
+    ]
+  },
+  {
+    "query": "What commitments am I at risk of missing?",
+    "intent": "RISK",
+    "answer": "You have several commitments at risk of being missed:\n\n**HIGH Risk:**\n1.  **Hiring Rubric (Senior/Junior scoring split):** Rhea (finance, recruiting) is waiting for the senior/junior scoring split for the hiring rubric. It was due on April 12 and is now urgently needed by April 13 12:00 UTC (17:30 IST) today. This is at high risk because the initial deadline has already been missed, and Rhea sent an urgent nudge today (April 13 03:05 UTC) setting an immediate new deadline. This deliverable is critical for scheduling interviews and the April 15 interview calibration.\n2.  **Feedback on onboarding empty states:** Maya (UI Eng) is waiting for your feedback on onboarding empty states. This is due before she cuts the prototype on Wednesday, April 15. This is at high risk because Maya has sent repeated nudges (on April 01 and April 11) indicating a delay, and the deadline for cutting the prototype is within 48 hours.\n\n**MEDIUM Risk:**\n1.  **Empty-state copy choices:** Maya (product) is waiting for your empty-state copy choices, due by Tuesday morning, April 14. This is at medium risk because the deadline is tomorrow morning, and Maya has stated she will proceed with a default if the choices are not provided, indicating a potential for your input to be bypassed.\n2.  **Incident doc: prevention owner and rollback drill date:** Dev (ops) is waiting for the prevention owner and rollback drill date for the incident document. There is no explicit deadline, but it is needed to complete the incident doc. This is at medium risk because Dev sent a nudge today (April 13 12:05 UTC) indicating these items are still pending and are holding up the document.\n3.  **Retry-budget decision write-up:** Dev (infra) is waiting for a written-up retry-budget decision. This is due before claiming sub-2s retrieval in the proposal, with no explicit date. This is at medium risk because Dev sent a nudge on April 09, indicating this decision is still pending and is a blocking item for the proposal.\n\n**LOW Risk:**\n1.  **Empty-state storyboard:** Attendees of the UIE design critique are waiting for the empty-state storyboard. This is due for the UIE design critique on April 14 11:30 IST. This is at low risk because it is a required deliverable for a meeting tomorrow, within the 48-hour window. There is no explicit signal of delay, but it is a commitment with a near-term deadline.\n2.  **Q2 launch review: Owner table:** Attendees of the Q2 launch review are waiting for the owner table. This is due for the Q2 launch review on April 15 11:00 IST. This is at low risk because it is a required deliverable for a meeting on Wednesday, within the 48-hour window. There is no explicit signal of delay, but it is a commitment with a near-term deadline.",
+    "selected_context": [
+      {
+        "event_id": 164,
+        "timestamp": "2026-04-13T03:05:00+00:00",
+        "source": "slack",
+        "content": "#finance Rhea: Hiring rubric was due Apr 12. Please send the senior/junior scoring split by noon so interviews can be scheduled.",
+        "signal_score": 0.78,
+        "signal_type": "COMMITMENT",
+        "rrf_score": 0.6232,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 146,
+        "timestamp": "2026-04-11T13:30:00+00:00",
+        "source": "calendar",
+        "content": "Calendar cancellation: Apr 12 UIE work block removed. Conflict with apartment maintenance visit.",
+        "signal_score": 0.6844,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.3645,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 183,
+        "timestamp": "2026-04-14T07:30:00+00:00",
+        "source": "slack",
+        "content": "#finance Rhea: Interview calibration can happen Apr 15, but only if the rubric lands Apr 13.",
+        "signal_score": 0.546,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.2924,
+        "used_in_answer": true
+      },
+      {
+        "event_id": 172,
+        "timestamp": "2026-04-13T09:40:00+00:00",
+        "source": "whatsapp",
+        "content": "Karan: I cannot pick Pari on Apr 15 after all. Flight moved. You need to leave by 17:20 for the parent-teacher call.",
+        "signal_score": 0.518,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.2768,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 82,
+        "timestamp": "2026-04-07T07:54:00+00:00",
+        "source": "calendar",
+        "content": "Working session scheduled for Apr 13 12:30 IST.",
+        "signal_score": 0.3801,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.2072,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 83,
+        "timestamp": "2026-04-07T08:25:00+00:00",
+        "source": "gmail",
+        "content": "Rhea: I need the senior/junior scoring split by Apr 12 so recruiting can schedule interviews next week.",
+        "signal_score": 0.3566,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.1942,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 182,
+        "timestamp": "2026-04-14T06:00:00+00:00",
+        "source": "calendar",
+        "content": "UIE design critique Apr 14 11:30 IST. Bring empty-state storyboard.",
+        "signal_score": 0.3482,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.1883,
+        "used_in_answer": true
+      },
+      {
+        "event_id": 194,
+        "timestamp": "2026-04-15T04:30:00+00:00",
+        "source": "calendar",
+        "content": "Interview calibration Apr 15 10:00 IST. Candidate packets depend on the rubric.",
+        "signal_score": 0.2614,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.1126,
+        "used_in_answer": true
+      },
+      {
+        "event_id": 174,
+        "timestamp": "2026-04-13T10:31:00+00:00",
+        "source": "slack",
+        "content": "#team Dev: Can we move the handoff by 30 minutes? Calendar is messy today.",
+        "signal_score": 0.234,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.0995,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 175,
+        "timestamp": "2026-04-13T12:05:00+00:00",
+        "source": "slack",
+        "content": "#ops Dev: Incident doc is almost done, but prevention owner and rollback drill date still need you.",
+        "signal_score": 0.195,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.0841,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 195,
+        "timestamp": "2026-04-15T05:30:00+00:00",
+        "source": "calendar",
+        "content": "Q2 launch review Apr 15 11:00 IST. Owner table required.",
+        "signal_score": 0.185,
+        "signal_type": "TASK",
+        "rrf_score": 0.0809,
+        "used_in_answer": true
+      },
+      {
+        "event_id": 17,
+        "timestamp": "2026-04-02T04:15:00+00:00",
+        "source": "notion",
+        "content": "UIE appendix still missing data retention answer, SOC2 wording, and procurement estimate.",
+        "signal_score": 0.1388,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.0755,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 33,
+        "timestamp": "2026-04-03T08:10:00+00:00",
+        "source": "reminder",
+        "content": "Renew car insurance before Apr 15 18:00 IST. Portal locks renewals during overnight maintenance.",
+        "signal_score": 0.1455,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.0665,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 145,
+        "timestamp": "2026-04-11T11:45:00+00:00",
+        "source": "slack",
+        "content": "#product Maya: Need the empty-state copy choices by Tuesday morning or I will pick the safest default.",
+        "signal_score": 0.1438,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.0647,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 119,
+        "timestamp": "2026-04-09T15:10:00+00:00",
+        "source": "slack",
+        "content": "#infra Dev: Retry-budget decision needs to be written up before we claim sub-2s retrieval in the proposal.",
+        "signal_score": 0.131,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.0582,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 31,
+        "timestamp": "2026-04-03T05:45:00+00:00",
+        "source": "notion",
+        "content": "Aarav writes best before calls; avoid scheduling proposal drafting blocks after 16:00.",
+        "signal_score": 0.1171,
+        "signal_type": "PREFERENCE",
+        "rrf_score": 0.0528,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 10,
+        "timestamp": "2026-04-01T14:30:00+00:00",
+        "source": "slack",
+        "content": "#uieng Maya: Aarav, I still need your feedback on onboarding empty states before I cut the prototype Wednesday.",
+        "signal_score": 0.1096,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.0525,
+        "used_in_answer": false
+      }
+    ],
+    "reasoning": {
+      "why_selected": "The selection was driven by identifying commitments made to named individuals that either have a deadline within 48 hours of the current time (2026-04-13T03:00Z) or show evidence of delay through repeated nudges, lack of completion signals, or missed deadlines. Specific signals included explicit deadlines, 'was due' statements, 'still need your feedback' messages, and 'holding up' or 'blocking' statements.",
+      "why_ignored": "Self-notes, general calendar events without specific deliverables or named people waiting, and commitments without any indication of a deadline or delay were ignored. For example, the 'Working session scheduled for Apr 13 12:30 IST' was ignored as it's a meeting, not a deliverable at risk. The 'UIE work block removed' was ignored as it's a cancellation, not a commitment. Personal reminders like 'Renew car insurance' and notes like 'UIE appendix still missing data' were also ignored as they are not commitments to other named people.",
+      "contradictions_resolved": [
+        {
+          "topic": "hiring_rubric:deadline",
+          "stale": "Apr 15 13:00 IST; I need the rubric before",
+          "canonical": "Apr 15 10:00 IST"
+        },
+        {
+          "topic": "hiring_rubric:deadline",
+          "stale": "Apr 14 10:00 IST; candidate packets due",
+          "canonical": "Apr 15 10:00 IST"
+        },
+        {
+          "topic": "uie_proposal:deadline",
+          "stale": "Apr 11 18:00 IST",
+          "canonical": "Apr 14 11:30 IST"
+        },
+        {
+          "topic": "uie_proposal:deadline",
+          "stale": "Apr 13 09:30 IST",
+          "canonical": "Apr 14 11:30 IST"
+        },
+        {
+          "topic": "uie_proposal:deadline",
+          "stale": "Apr 13 15:30 IST ELT",
+          "canonical": "Apr 14 11:30 IST"
+        },
+        {
+          "topic": "uie_proposal:deadline",
+          "stale": "Apr 13 09:30 IST",
+          "canonical": "Apr 14 11:30 IST"
+        },
+        {
+          "topic": "uie_proposal:deadline",
+          "stale": "Apr 13 11:00 IST",
+          "canonical": "Apr 14 11:30 IST"
+        },
+        {
+          "topic": "uie_proposal:deadline",
+          "stale": "Apr 13 12:30 IST",
+          "canonical": "Apr 14 11:30 IST"
+        }
+      ],
+      "uncertainty": "For the 'Incident doc: prevention owner and rollback drill date' and 'Retry-budget decision write-up', explicit deadlines are not provided in the context, only nudges indicating they are pending and blocking. For the 'Empty-state storyboard' and 'Q2 launch review: Owner table', there is no explicit signal of delay, but they are included due to being required deliverables for meetings within the 48-hour window."
+    },
+    "step1_stats": {
+      "total_events": 200,
+      "after_noise_filter": 127,
+      "bm25_candidates": 5,
+      "semantic_candidates": 50,
+      "union_candidates": 51,
+      "selected_for_context": 25,
+      "query_intent": "RISK",
+      "query_keywords": [
+        "commitments",
+        "risk",
+        "missing",
+        "what",
+        "missing?"
+      ]
+    },
+    "contradictions": [
+      {
+        "topic": "hiring_rubric:deadline",
+        "stale_event_id": 55,
+        "stale_value": "Apr 15 13:00 IST; I need the rubric before",
+        "canonical_event_id": 194,
+        "canonical_value": "Apr 15 10:00 IST"
+      },
+      {
+        "topic": "hiring_rubric:deadline",
+        "stale_event_id": 106,
+        "stale_value": "Apr 14 10:00 IST; candidate packets due",
+        "canonical_event_id": 194,
+        "canonical_value": "Apr 15 10:00 IST"
+      },
+      {
+        "topic": "uie_proposal:deadline",
+        "stale_event_id": 16,
+        "stale_value": "Apr 11 18:00 IST",
+        "canonical_event_id": 182,
+        "canonical_value": "Apr 14 11:30 IST"
+      },
+      {
+        "topic": "uie_proposal:deadline",
+        "stale_event_id": 27,
+        "stale_value": "Apr 13 09:30 IST",
+        "canonical_event_id": 182,
+        "canonical_value": "Apr 14 11:30 IST"
+      },
+      {
+        "topic": "uie_proposal:deadline",
+        "stale_event_id": 141,
+        "stale_value": "Apr 13 15:30 IST ELT",
+        "canonical_event_id": 182,
+        "canonical_value": "Apr 14 11:30 IST"
+      },
+      {
+        "topic": "uie_proposal:deadline",
+        "stale_event_id": 165,
+        "stale_value": "Apr 13 09:30 IST",
+        "canonical_event_id": 182,
+        "canonical_value": "Apr 14 11:30 IST"
+      },
+      {
+        "topic": "uie_proposal:deadline",
+        "stale_event_id": 166,
+        "stale_value": "Apr 13 11:00 IST",
+        "canonical_event_id": 182,
+        "canonical_value": "Apr 14 11:30 IST"
+      },
+      {
+        "topic": "uie_proposal:deadline",
+        "stale_event_id": 168,
+        "stale_value": "Apr 13 12:30 IST",
+        "canonical_event_id": 182,
+        "canonical_value": "Apr 14 11:30 IST"
+      }
+    ]
+  },
+  {
+    "query": "What have I been procrastinating on?",
+    "intent": "BEHAVIORAL",
+    "answer": "You have been procrastinating on three main tasks:\n\n1.  **Sending Mom's cardiology report summary:**\n    *   **Timeline:** This task was first mentioned on April 5th, when you noted you owed Mom the summary before her Tuesday (April 14th) appointment. On April 6th, you were reminded to send the report summary that night. Most recently, on April 13th, Mom asked you to remind her after dinner if she forgets to send the cardiology report photo, indicating it's still pending.\n    *   **Consequence of delay:** Mom's cardiology appointment is tomorrow, April 14th, at 09:00 IST. Without the report summary, she will not have it for her doctor's visit.\n\n2.  **Finishing the finance hiring rubric, specifically the senior/junior scoring split:**\n    *   **Timeline:** Rhea first requested the rubric on April 5th, stating it was needed before invites went out for the April 15th interview calibration. On April 7th, she reiterated the need for the senior/junior scoring split by April 12th so recruiting could schedule interviews. On April 13th, Rhea explicitly stated the rubric was due April 12th and requested the split by noon today (April 13th) to allow interviews to be scheduled. You also noted on April 13th that you need to finish the rubric tonight.\n    *   **Consequence of delay:** Interviews cannot be scheduled, and the interview calibration scheduled for April 15th at 13:00 IST will be impacted if interview invitations have not been sent out.\n\n3.  **Providing feedback on UIE onboarding empty states, empty-state copy choices, and the empty-state storyboard:**\n    *   **Timeline:** On April 1st, Maya requested your feedback on onboarding empty states before she cut the prototype on Wednesday (April 3rd). On April 8th, Maya asked you to bring the empty-state storyboard for the design critique on April 14th at 11:30 IST. On April 11th, Maya requested the empty-state copy choices by Tuesday morning (April 14th), stating she would pick the safest default otherwise. A calendar event on April 14th also reminds you to bring the empty-state storyboard for the UIE design critique.\n    *   **Consequence of delay:** Your feedback on onboarding empty states is significantly overdue, likely impacting the prototype cut on April 3rd. If the empty-state copy choices are not provided by tomorrow morning (April 14th), Maya will select the default options. The UIE design critique tomorrow, April 14th, at 11:30 IST will not have the required empty-state storyboard.",
+    "selected_context": [
+      {
+        "event_id": 164,
+        "timestamp": "2026-04-13T03:05:00+00:00",
+        "source": "slack",
+        "content": "#finance Rhea: Hiring rubric was due Apr 12. Please send the senior/junior scoring split by noon so interviews can be scheduled.",
+        "signal_score": 0.78,
+        "signal_type": "COMMITMENT",
+        "rrf_score": 0.3203,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 172,
+        "timestamp": "2026-04-13T09:40:00+00:00",
+        "source": "whatsapp",
+        "content": "Karan: I cannot pick Pari on Apr 15 after all. Flight moved. You need to leave by 17:20 for the parent-teacher call.",
+        "signal_score": 0.518,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.2143,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 137,
+        "timestamp": "2026-04-11T00:04:00+00:00",
+        "source": "calendar",
+        "content": "Focus block scheduled for Apr 14 12:30 IST.",
+        "signal_score": 0.4688,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.1954,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 82,
+        "timestamp": "2026-04-07T07:54:00+00:00",
+        "source": "calendar",
+        "content": "Working session scheduled for Apr 13 12:30 IST.",
+        "signal_score": 0.3801,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.159,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 75,
+        "timestamp": "2026-04-06T20:00:00+00:00",
+        "source": "calendar",
+        "content": "Focus block scheduled for Apr 14 15:00 IST.",
+        "signal_score": 0.3679,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.1549,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 83,
+        "timestamp": "2026-04-07T08:25:00+00:00",
+        "source": "gmail",
+        "content": "Rhea: I need the senior/junior scoring split by Apr 12 so recruiting can schedule interviews next week.",
+        "signal_score": 0.3566,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.1494,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 68,
+        "timestamp": "2026-04-06T05:40:00+00:00",
+        "source": "calendar",
+        "content": "Mom cardiology appointment Apr 14 09:00 IST; send report summary tonight.",
+        "signal_score": 0.259,
+        "signal_type": "TASK",
+        "rrf_score": 0.1458,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 182,
+        "timestamp": "2026-04-14T06:00:00+00:00",
+        "source": "calendar",
+        "content": "UIE design critique Apr 14 11:30 IST. Bring empty-state storyboard.",
+        "signal_score": 0.3482,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.1458,
+        "used_in_answer": true
+      },
+      {
+        "event_id": 67,
+        "timestamp": "2026-04-06T04:20:00+00:00",
+        "source": "slack",
+        "content": "#growth Sonal: Can you send the Q2 launch checklist by EOD? I need owners, not just phases.",
+        "signal_score": 0.2572,
+        "signal_type": "TASK",
+        "rrf_score": 0.1416,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 174,
+        "timestamp": "2026-04-13T10:31:00+00:00",
+        "source": "slack",
+        "content": "#team Dev: Can we move the handoff by 30 minutes? Calendar is messy today.",
+        "signal_score": 0.234,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.1016,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 95,
+        "timestamp": "2026-04-08T05:35:00+00:00",
+        "source": "slack",
+        "content": "#uieng Maya: Design critique is Tue Apr 14 11:30 IST. Please bring the empty-state storyboard, not just screenshots.",
+        "signal_score": 0.1772,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.0784,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 145,
+        "timestamp": "2026-04-11T11:45:00+00:00",
+        "source": "slack",
+        "content": "#product Maya: Need the empty-state copy choices by Tuesday morning or I will pick the safest default.",
+        "signal_score": 0.1438,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.0651,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 58,
+        "timestamp": "2026-04-05T10:15:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: I owe Mom the cardiology report summary before her Tuesday appointment.",
+        "signal_score": 0.1429,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.0638,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 30,
+        "timestamp": "2026-04-03T04:30:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: Draft reply to Southridge SOW. We promised redlines Friday and I still need Priya's clause 8 note.",
+        "signal_score": 0.1073,
+        "signal_type": "TASK",
+        "rrf_score": 0.0633,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 17,
+        "timestamp": "2026-04-02T04:15:00+00:00",
+        "source": "notion",
+        "content": "UIE appendix still missing data retention answer, SOC2 wording, and procurement estimate.",
+        "signal_score": 0.1388,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.0615,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 10,
+        "timestamp": "2026-04-01T14:30:00+00:00",
+        "source": "slack",
+        "content": "#uieng Maya: Aarav, I still need your feedback on onboarding empty states before I cut the prototype Wednesday.",
+        "signal_score": 0.1096,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.0511,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 55,
+        "timestamp": "2026-04-05T07:00:00+00:00",
+        "source": "gmail",
+        "content": "Rhea: Interview calibration moved to Apr 15 13:00 IST; I need the rubric before invites go out.",
+        "signal_score": 0.0983,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.0475,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 43,
+        "timestamp": "2026-04-04T05:15:00+00:00",
+        "source": "calendar",
+        "content": "Parent-teacher call for Pari Apr 15 17:30 IST. Join from phone if still commuting.",
+        "signal_score": 0.0896,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.043,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 161,
+        "timestamp": "2026-04-12T15:00:00+00:00",
+        "source": "gmail",
+        "content": "Aarav to Rhea: For junior interviews, I want a debugging exercise before any system design talk.",
+        "signal_score": 0.0746,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.0367,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 167,
+        "timestamp": "2026-04-13T06:10:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: Need to finish finance hiring rubric tonight; senior AI engineer loop needs system design + evals, junior needs debugging + data sense.",
+        "signal_score": 0.042,
+        "signal_type": "TASK",
+        "rrf_score": 0.0331,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 173,
+        "timestamp": "2026-04-13T10:20:00+00:00",
+        "source": "whatsapp",
+        "content": "Mom: Remind me after dinner if I forget to send the cardiology report photo.",
+        "signal_score": 0.042,
+        "signal_type": "TASK",
+        "rrf_score": 0.0304,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 159,
+        "timestamp": "2026-04-12T11:46:00+00:00",
+        "source": "slack",
+        "content": "#team Priya: Can we move standup by 30 minutes? Calendar is messy today.",
+        "signal_score": 0.0472,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.0273,
+        "used_in_answer": false
+      }
+    ],
+    "reasoning": {
+      "why_selected": "Tasks were selected based on appearing two or more times across different events, with no explicit completion signals ('sent', 'done', 'confirmed', 'uploaded', 'submitted') between their first and last mentions. For each identified task, the timeline of mentions and the stated consequences of continued delay were extracted.",
+      "why_ignored": "Ignored items include single-mention tasks (e.g., Q2 launch checklist, Southridge SOW reply, UIE appendix items), general calendar events not representing specific deliverables (e.g., focus blocks, working sessions, Mom's appointment itself, Pari's parent-teacher call), and requests to reschedule meetings. Background context not directly tied to a procrastinated task was also ignored.",
+      "contradictions_resolved": [
+        {
+          "topic": "uie_proposal:deadline",
+          "stale": "Apr 13 09:30 IST",
+          "canonical": "Apr 14 11:30 IST"
+        }
+      ],
+      "uncertainty": "All necessary information regarding the tasks, their timelines, and consequences was present in the provided context. No significant uncertainties or missing information were identified."
+    },
+    "step1_stats": {
+      "total_events": 200,
+      "after_noise_filter": 127,
+      "bm25_candidates": 1,
+      "semantic_candidates": 50,
+      "union_candidates": 51,
+      "selected_for_context": 25,
+      "query_intent": "BEHAVIORAL",
+      "query_keywords": [
+        "procrastinating",
+        "what",
+        "have",
+        "been"
+      ]
+    },
+    "contradictions": [
+      {
+        "topic": "uie_proposal:deadline",
+        "stale_event_id": 27,
+        "stale_value": "Apr 13 09:30 IST",
+        "canonical_event_id": 182,
+        "canonical_value": "Apr 14 11:30 IST"
+      },
+      {
+        "topic": "uie_proposal:deadline",
+        "stale_event_id": 165,
+        "stale_value": "Apr 13 09:30 IST",
+        "canonical_event_id": 182,
+        "canonical_value": "Apr 14 11:30 IST"
+      },
+      {
+        "topic": "uie_proposal:deadline",
+        "stale_event_id": 168,
+        "stale_value": "Apr 13 12:30 IST",
+        "canonical_event_id": 182,
+        "canonical_value": "Apr 14 11:30 IST"
+      }
+    ]
+  },
+  {
+    "query": "Summarize everything related to the UIE proposal.",
+    "intent": "TOPIC",
+    "answer": "The UIE proposal has a key deadline for a design critique scheduled for tomorrow, April 14, at 11:30 IST. For this critique, Maya expects you to bring the empty-state storyboard, not just screenshots. Today, April 13, there is a UIE working session at 12:30 IST. You also have focus blocks scheduled for April 14 at 12:30 IST and 15:00 IST, which could be used for UIE work, especially given a UIE work block for April 12 was cancelled due to apartment maintenance.\n\nThere are several outstanding gaps and blockers for the proposal:\n*   **Design**: The empty-state storyboard needs to be prepared for tomorrow's design critique.\n*   **Technical**: Dev requires the retry-budget decision to be written up before claiming sub-2s retrieval in the proposal.\n*   **Appendix**: The UIE appendix is still missing the data retention answer, SOC2 wording, and a procurement estimate.\n\nKey people involved include:\n*   **Maya**: Expects the empty-state storyboard for the design critique.\n*   **Dev**: Needs the retry-budget decision for the proposal.\n*   **Aarav**: Prefers writing before calls and advises against scheduling proposal drafting blocks after 16:00. He also mentioned a potential \"UIE fallout meeting\" for Thursday morning (April 16).\n\nImmediate next actions include attending today's UIE working session, prioritizing the preparation of the empty-state storyboard for tomorrow's design critique, writing up the retry-budget decision, and addressing the missing items in the UIE appendix.",
+    "selected_context": [
+      {
+        "event_id": 164,
+        "timestamp": "2026-04-13T03:05:00+00:00",
+        "source": "slack",
+        "content": "#finance Rhea: Hiring rubric was due Apr 12. Please send the senior/junior scoring split by noon so interviews can be scheduled.",
+        "signal_score": 0.78,
+        "signal_type": "COMMITMENT",
+        "rrf_score": 0.3189,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 146,
+        "timestamp": "2026-04-11T13:30:00+00:00",
+        "source": "calendar",
+        "content": "Calendar cancellation: Apr 12 UIE work block removed. Conflict with apartment maintenance visit.",
+        "signal_score": 0.6844,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.2873,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 137,
+        "timestamp": "2026-04-11T00:04:00+00:00",
+        "source": "calendar",
+        "content": "Focus block scheduled for Apr 14 12:30 IST.",
+        "signal_score": 0.4688,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.194,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 106,
+        "timestamp": "2026-04-09T05:30:00+00:00",
+        "source": "calendar",
+        "content": "Weekly hiring sync Apr 14 10:00 IST; candidate packets due before the meeting.",
+        "signal_score": 0.4433,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.1841,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 82,
+        "timestamp": "2026-04-07T07:54:00+00:00",
+        "source": "calendar",
+        "content": "Working session scheduled for Apr 13 12:30 IST.",
+        "signal_score": 0.3801,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.1591,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 182,
+        "timestamp": "2026-04-14T06:00:00+00:00",
+        "source": "calendar",
+        "content": "UIE design critique Apr 14 11:30 IST. Bring empty-state storyboard.",
+        "signal_score": 0.3482,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.1565,
+        "used_in_answer": true
+      },
+      {
+        "event_id": 75,
+        "timestamp": "2026-04-06T20:00:00+00:00",
+        "source": "calendar",
+        "content": "Focus block scheduled for Apr 14 15:00 IST.",
+        "signal_score": 0.3679,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.1535,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 83,
+        "timestamp": "2026-04-07T08:25:00+00:00",
+        "source": "gmail",
+        "content": "Rhea: I need the senior/junior scoring split by Apr 12 so recruiting can schedule interviews next week.",
+        "signal_score": 0.3566,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.1485,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 68,
+        "timestamp": "2026-04-06T05:40:00+00:00",
+        "source": "calendar",
+        "content": "Mom cardiology appointment Apr 14 09:00 IST; send report summary tonight.",
+        "signal_score": 0.259,
+        "signal_type": "TASK",
+        "rrf_score": 0.1108,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 174,
+        "timestamp": "2026-04-13T10:31:00+00:00",
+        "source": "slack",
+        "content": "#team Dev: Can we move the handoff by 30 minutes? Calendar is messy today.",
+        "signal_score": 0.234,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.0999,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 195,
+        "timestamp": "2026-04-15T05:30:00+00:00",
+        "source": "calendar",
+        "content": "Q2 launch review Apr 15 11:00 IST. Owner table required.",
+        "signal_score": 0.185,
+        "signal_type": "TASK",
+        "rrf_score": 0.0796,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 95,
+        "timestamp": "2026-04-08T05:35:00+00:00",
+        "source": "slack",
+        "content": "#uieng Maya: Design critique is Tue Apr 14 11:30 IST. Please bring the empty-state storyboard, not just screenshots.",
+        "signal_score": 0.1772,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.079,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 197,
+        "timestamp": "2026-04-15T07:10:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: Actually don't book the dentist for Thursday morning if the UIE fallout meeting appears.",
+        "signal_score": 0.168,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.0746,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 17,
+        "timestamp": "2026-04-02T04:15:00+00:00",
+        "source": "notion",
+        "content": "UIE appendix still missing data retention answer, SOC2 wording, and procurement estimate.",
+        "signal_score": 0.1388,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.0722,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 119,
+        "timestamp": "2026-04-09T15:10:00+00:00",
+        "source": "slack",
+        "content": "#infra Dev: Retry-budget decision needs to be written up before we claim sub-2s retrieval in the proposal.",
+        "signal_score": 0.131,
+        "signal_type": "CONTEXT",
+        "rrf_score": 0.0674,
+        "used_in_answer": false
+      },
+      {
+        "event_id": 31,
+        "timestamp": "2026-04-03T05:45:00+00:00",
+        "source": "notion",
+        "content": "Aarav writes best before calls; avoid scheduling proposal drafting blocks after 16:00.",
+        "signal_score": 0.1171,
+        "signal_type": "PREFERENCE",
+        "rrf_score": 0.0555,
+        "used_in_answer": false
+      }
+    ],
+    "reasoning": {
+      "why_selected": "The selection was driven by keywords such as 'UIE', 'proposal', 'design critique', 'appendix', 'retry-budget', and 'working session'. Information was clustered around the UIE design critique (deadline, Maya's deliverable), the UIE appendix (missing content), and technical requirements (Dev's retry-budget). Time-awareness was crucial, prioritizing items due today (working session) and tomorrow (design critique).",
+      "why_ignored": "Items unrelated to the UIE proposal, such as Mom's cardiology appointment, Q2 launch review, weekly hiring sync, Rhea's hiring rubric, and Dev's request to move a handoff, were ignored. Stale values for the UIE proposal deadline were explicitly ignored in favor of the canonical value.",
+      "contradictions_resolved": [
+        {
+          "topic": "uie_proposal:deadline",
+          "stale": "Apr 11 18:00 IST",
+          "canonical": "Apr 14 11:30 IST"
+        },
+        {
+          "topic": "uie_proposal:deadline",
+          "stale": "Apr 13 09:30 IST",
+          "canonical": "Apr 14 11:30 IST"
+        },
+        {
+          "topic": "uie_proposal:deadline",
+          "stale": "Monday Apr 13 15:00 IST",
+          "canonical": "Apr 14 11:30 IST"
+        },
+        {
+          "topic": "uie_proposal:deadline",
+          "stale": "Apr 10 16:00 to Apr 13 14:30 IST",
+          "canonical": "Apr 14 11:30 IST"
+        },
+        {
+          "topic": "uie_proposal:deadline",
+          "stale": "Apr 13 15:30 IST ELT",
+          "canonical": "Apr 14 11:30 IST"
+        },
+        {
+          "topic": "uie_proposal:deadline",
+          "stale": "Apr 13 09:30 IST",
+          "canonical": "Apr 14 11:30 IST"
+        },
+        {
+          "topic": "uie_proposal:deadline",
+          "stale": "Apr 13 11:00 IST",
+          "canonical": "Apr 14 11:30 IST"
+        },
+        {
+          "topic": "uie_proposal:deadline",
+          "stale": "Apr 13 12:30 IST",
+          "canonical": "Apr 14 11:30 IST"
+        },
+        {
+          "topic": "uie_proposal:deadline",
+          "stale": "Apr 13 14:30 IST",
+          "canonical": "Apr 14 11:30 IST"
+        }
+      ],
+      "uncertainty": "While the canonical deadline for the UIE design critique (Apr 14 11:30 IST) was identified with event ID 182, other relevant context items such as the UIE working session, focus blocks, and specific stakeholder requests (from Slack, Notion, WhatsApp) did not have explicit integer event IDs provided in the context."
+    },
+    "step1_stats": {
+      "total_events": 200,
+      "after_noise_filter": 127,
+      "bm25_candidates": 28,
+      "semantic_candidates": 50,
+      "union_candidates": 55,
+      "selected_for_context": 25,
+      "query_intent": "TOPIC",
+      "query_keywords": [
+        "uie",
+        "proposal",
+        "related",
+        "summarize",
+        "everything",
+        "proposal."
+      ]
+    },
+    "contradictions": [
+      {
+        "topic": "uie_proposal:deadline",
+        "stale_event_id": 16,
+        "stale_value": "Apr 11 18:00 IST",
+        "canonical_event_id": 182,
+        "canonical_value": "Apr 14 11:30 IST"
+      },
+      {
+        "topic": "uie_proposal:deadline",
+        "stale_event_id": 27,
+        "stale_value": "Apr 13 09:30 IST",
+        "canonical_event_id": 182,
+        "canonical_value": "Apr 14 11:30 IST"
+      },
+      {
+        "topic": "uie_proposal:deadline",
+        "stale_event_id": 108,
+        "stale_value": "Monday Apr 13 15:00 IST",
+        "canonical_event_id": 182,
+        "canonical_value": "Apr 14 11:30 IST"
+      },
+      {
+        "topic": "uie_proposal:deadline",
+        "stale_event_id": 110,
+        "stale_value": "Apr 10 16:00 to Apr 13 14:30 IST",
+        "canonical_event_id": 182,
+        "canonical_value": "Apr 14 11:30 IST"
+      },
+      {
+        "topic": "uie_proposal:deadline",
+        "stale_event_id": 141,
+        "stale_value": "Apr 13 15:30 IST ELT",
+        "canonical_event_id": 182,
+        "canonical_value": "Apr 14 11:30 IST"
+      },
+      {
+        "topic": "uie_proposal:deadline",
+        "stale_event_id": 165,
+        "stale_value": "Apr 13 09:30 IST",
+        "canonical_event_id": 182,
+        "canonical_value": "Apr 14 11:30 IST"
+      },
+      {
+        "topic": "uie_proposal:deadline",
+        "stale_event_id": 166,
+        "stale_value": "Apr 13 11:00 IST",
+        "canonical_event_id": 182,
+        "canonical_value": "Apr 14 11:30 IST"
+      },
+      {
+        "topic": "uie_proposal:deadline",
+        "stale_event_id": 168,
+        "stale_value": "Apr 13 12:30 IST",
+        "canonical_event_id": 182,
+        "canonical_value": "Apr 14 11:30 IST"
+      },
+      {
+        "topic": "uie_proposal:deadline",
+        "stale_event_id": 170,
+        "stale_value": "Apr 13 14:30 IST",
+        "canonical_event_id": 182,
+        "canonical_value": "Apr 14 11:30 IST"
+      }
+    ]
+  }
+]
